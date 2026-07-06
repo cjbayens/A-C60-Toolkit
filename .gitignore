@@ -1,0 +1,12 @@
+# Raw planning/research markdowns from Claude sessions — kept locally, not versioned
+research-notes/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Local Claude Code settings
+.claude/settings.local.json
